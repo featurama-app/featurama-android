@@ -220,6 +220,10 @@ setContent {
 
 The board includes pagination, votes, moderation state, author editing, comments, and email collection from project config. Without a configured user, it creates a persistent anonymous ID local to the app. It submits permission-free device diagnostics with new requests. It does not read hardware identifiers, contacts, or location.
 
+### Store review links
+
+Project config includes optional `reviewLinks.appStoreUrl` and `reviewLinks.playStoreUrl`. Older servers omit `reviewLinks`, which then parses as `null`. The board does not show these links.
+
 ## Comments and project config
 
 ```kotlin
